@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-JD Technology Group (京东科技集团) is the technology and cloud subsidiary of JD.com, delivering digital-transformation services to government, financial institutions, and enterprises. Its primary developer surface is JD Cloud (京东云), a full-stack public cloud offering compute, storage, databases, networking, AI, security, and industry solutions exposed through the JD Cloud OpenAPI. Developers integrate via signed (access-key / secret-key) OpenAPI calls to per-service endpoints, and JD Technology publishes first-party SDKs for Java, Go, Python, PHP, .NET, Node.js and iOS plus a cross-platform command line (jdc) on GitHub. This profile was surfaced as a portfolio company of hongshan and enriched from JD Technology's public developer surfaces.
+JD Technology Group (京东科技集团) is the technology and cloud subsidiary of JD.com, delivering digital-transformation services to government, financial institutions, and enterprises. Its primary developer surface is JD Cloud (京东云), a full-stack public cloud offering compute, storage, databases, networking, AI, security, and industry solutions exposed through the JD Cloud OpenAPI. Developers integrate via signed (access-key / secret-key) OpenAPI calls to per-service endpoints, and JD Technology publishes first-party SDKs for Java, Go, Python, PHP, .NET, Node.js and iOS plus a cross-platform command line (jdc) on GitHub. This profile was surfaced as a portfolio company of HSG and enriched from JD Technology's public developer surfaces.
 
 **Areas:** Company · Technology · Cloud · Cloud Computing · Infrastructure · Fintech · Artificial Intelligence · Developer Platform · OpenAPI · China
 
@@ -72,20 +72,27 @@ JD Technology Group (京东科技集团) is the technology and cloud subsidiary 
 
 Everything profiled for JD Technology is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/jd-technology/](https://apis.io/providers/jd-technology/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [JD Cloud OpenAPI](https://apis.io/apis/jd-technology/jd-cloud-openapi/) — JD Cloud OpenAPI is the programmatic control plane for JD Technology's public cloud — compute (VM), storage, databases (RDS), networking, containers, CDN,…
+- [JD Technology API](https://apis.io/apis/jd-technology/jd-technology-api/) — JD Technology API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-10); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [JD Technology API Rules](https://apis.io/rules/jd-technology/jd-technology-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Jd Technology Authentication](https://apis.io/security/jd-technology/jd-technology-authentication/)
-- [Jd Technology Domain Security](https://apis.io/security/jd-technology/jd-technology-domain-security/)
+- [JD Technology Authentication](https://apis.io/security/jd-technology/jd-technology-authentication/)
+- [JD Technology Domain Security](https://apis.io/security/jd-technology/jd-technology-domain-security/)
 
 ## Where to find this API
 
@@ -100,16 +107,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 12.7** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 14.3** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 0.0 |
+| Access clarity | 10.6 |
 
 **Agent readiness 2.5** — human-only
 
@@ -134,8 +141,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/jd-technology/](https://apis.io/providers/jd-technology/).
 
